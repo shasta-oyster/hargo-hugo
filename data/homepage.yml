@@ -1,7 +1,7 @@
 ############################ banner ##########################
 banner:
   enable : true
-  title : "Easy Pills to Swallow"
+  title : "Easy Pills to \"Swallow\""
   content : "Your imagination is the only limit when it comes to the benefits of our placebo versions of all your favorite meds."
   image : "images/banner.png"
   # button
