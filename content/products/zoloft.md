@@ -11,7 +11,7 @@ price: "26.00"
 priceBefore: "29.00"
 
 # Product Short Description
-shortDescription: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut"
+shortDescription: "Sad is a state of mind. You know what else is a state of mind? New York. New York is a state of mind."
 
 #product ID
 productID: "5"

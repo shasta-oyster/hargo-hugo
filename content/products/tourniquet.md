@@ -11,7 +11,7 @@ price: "20.00"
 priceBefore: "25.00"
 
 # Product Short Description
-shortDescription: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut"
+shortDescription: "Tourniquets are an essential lifesaving measure for every emergency responder. While Placebo Tourniquets won't staunch catastrophic blood loss like a regular tourniquet, placing one might make you feel like you're doing something important."
 
 #product ID
 productID: "6"

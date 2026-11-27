@@ -11,7 +11,7 @@ price: "20.00"
 priceBefore: "25.00"
 
 # Product Short Description
-shortDescription: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut"
+shortDescription: "Ozempic assists with weight loss. Why does anyone want to lose weight? Because they're thinking other people are thinking things about them because of their weight. Now when you think of thinking, think placebo. That's exactly what it's for. If you think people did think differently about you because of your weight but you think people think you've lost weight because you think Placebo Ozempic is working, you've basically gotten the full benefit of the drug. *Please do not consume this product if you need to lose weight for medical reasons.*"
 
 #product ID
 productID: "8"

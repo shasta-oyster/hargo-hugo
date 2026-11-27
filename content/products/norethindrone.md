@@ -11,7 +11,7 @@ price: "30.00"
 priceBefore: ""
 
 # Product Short Description
-shortDescription: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut"
+shortDescription: "Placebo Norethindrone is a real tongue twister. Try saying that five times fast."
 
 #product ID
 productID: "7"

@@ -11,7 +11,7 @@ price: "20.00"
 priceBefore: ""
 
 # Product Short Description
-shortDescription: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut"
+shortDescription: "The purpose of Eliquis is to prevent blood clots by thinning your blood. It does this by blocking a clotting protein called Factor Xa. Placebo Eliquis won't do any of that because it's basically just sugar, but if you think it's the real thing because you didn't read the label closely you might at least feel safer!"
 
 #product ID
 productID: "3"

@@ -11,7 +11,7 @@ price: "20.00"
 priceBefore: "25.00"
 
 # Product Short Description
-shortDescription: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut"
+shortDescription: "Insulin is great if you have diabetes because it helps balance the sugar in your blood or something. Placebo Insulin isn't really Insulin but it does contain sugar so maybe???"
 
 #product ID
 productID: "9"

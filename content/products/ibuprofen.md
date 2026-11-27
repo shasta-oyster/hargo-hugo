@@ -1,5 +1,5 @@
 ---
-title: "Placebo Ibuprofen"
+title: "Placebo Tylenol"
 date: 2019-10-17T11:22:16+06:00
 draft: false
 
@@ -11,7 +11,7 @@ price: "20.00"
 priceBefore: "25.00"
 
 # Product Short Description
-shortDescription: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut"
+shortDescription: "Placebo Tylenol is rather unique in that it has exactly the same effects as regular Tylenol for some reason. Please don't expect a whole lot from this product."
 
 #product ID
 productID: "1"
