@@ -104,27 +104,27 @@ testimonial:
     # testimonial item loop
     - name : "Angelo Perara"
       image : "images/clients/client-1.jpg" # size 100px*100px
-      designation : "CEO, Dialogue Broad Band"
-      content : "Lorem ipsum dolor sit amet, <br> consetetur sadipscing elitr, diam <br> nonumy eirmod tempor"
+      designation : "Satisfied Customer"
+      content : "I think it helped but it might have just been my mind playing tricks on me."
       rating : "five" # rating star, one to five
       
     # testimonial item loop
     - name : "Riya Ventila"
       image : "images/clients/client-2.jpg" # size 100px*100px
-      designation : "CEO, Dialogue Broad Band"
-      content : "Lorem ipsum dolor sit amet, <br> consetetur sadipscing elitr, diam <br> nonumy eirmod tempor"
-      rating : "three" # rating star, one to five
-      
-    # testimonial item loop
-    - name : "john Doe"
-      image : "images/clients/client-3.jpg" # size 100px*100px
-      designation : "CEO, Dialogue Broad Band"
-      content : "Lorem ipsum dolor sit amet, <br> consetetur sadipscing elitr, diam <br> nonumy eirmod tempor"
-      rating : "five" # rating star, one to five
-      
-    # testimonial item loop
-    - name : "Riya Ventila"
-      image : "images/clients/client-2.jpg" # size 100px*100px
-      designation : "CEO, Dialogue Broad Band"
-      content : "Lorem ipsum dolor sit amet, <br> consetetur sadipscing elitr, diam <br> nonumy eirmod tempor"
+      designation : "Satisfied Customer"
+      content : "I swear something happened, it doesn't make any sense but I felt different."
       rating : "four" # rating star, one to five
+      
+    # testimonial item loop
+    - name : "Richard Perara"
+      image : "images/clients/client-3.jpg" # size 100px*100px
+      designation : "Unsatisfied Idiot"
+      content : "If you don't give me my money back, I promise you will be hearing from my lawyer."
+      rating : "one" # rating star, one to five
+      
+    # testimonial item loop
+    - name : "Riya Ventila"
+      image : "images/clients/client-2.jpg" # size 100px*100px
+      designation : "Satisfied Customer"
+      content : "Used a placebo tourniquet on some dude in a car accident. He bled out but I felt like a superhero. Bought five more right away."
+      rating : "five" # rating star, one to five
