@@ -11,7 +11,7 @@ price: "40.00"
 priceBefore: "49.00"
 
 # Product Short Description
-shortDescription: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut"
+shortDescription: "Do you think you're low on energy? How would you like to think you're not? This placebo Adderall is specially intended using the latest in science like molecular quantum physics and nano-engineering to convince you if you are easily convinced that you have an increase in dopamine and attention."
 
 #product ID
 productID: "4"

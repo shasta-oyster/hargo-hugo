@@ -11,7 +11,7 @@ price: "20.00"
 priceBefore: "25.00"
 
 # Product Short Description
-shortDescription: "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut"
+shortDescription: "The purpose of antibiotics is to kill evil little viruses and bugs that get into your body through open wounds or Chipotle. This specially designed placebo version of the world's most popular antibiotic is many degrees cheaper than namebrand, and while it does not have any real effects, if you think it does something you might feel better."
 
 #product ID
 productID: "2"

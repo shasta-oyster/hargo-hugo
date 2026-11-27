@@ -18,9 +18,10 @@ banner:
 about:
   enable : true
   title : "About Our Product"
-  content : "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et
-          dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet
-          clita kasd gubergren,"
+  content : "At the heart of Placebo Suppositories Inc. is an unwavering belief in the indomitable human spirit.
+    The mere notion that a medication *could* do something has been shown in clinical studies to sometimes
+    actually *do* something (even if it's almost nothing). Each lab tested sugar pill on our product menu is tailored through the science
+    of suggestion (what's on the label) to replicate the effects of the real thing."
   image : "images/about.png"
 
 
@@ -45,45 +46,46 @@ material:
     # material item loop
     - title : "Hopes"
       image : "images/material/material-1.png"
-      content : "Lorem ipsum dolor sit amet,be consetetur sadipscing elitr, sed diam nonumy eirmod tem"
+      content : "\"Hope is the thing with feathers that perches in the soul, and sings the tune without the words, and never stops at all.\" — Emily Dickinson"
       
     # material item loop
     - title : "Dreams"
       image : "images/material/material-2.png"
-      content : "Lorem ipsum dolor sit amet,be consetetur sadipscing elitr, sed diam nonumy eirmod tem"
+      content : "\"Dream as if you'll live forever. Live as if you'll die today.\" — James Dean"
       
     # material item loop
     - title : "Clinical Delusions"
       image : "images/material/material-3.png"
-      content : "Lorem ipsum dolor sit amet,be consetetur sadipscing elitr, sed diam nonumy eirmod tem"
+      content : "\"The [delusional] belief is not ordinarily accepted by other members of the persons's culture or subculture.\" (DSM-5, p.819)"
       
     # material item loop
-    #- title : "Tulshi leaf"
-    #  image : "images/material/material-4.png"
-    #  content : "Lorem ipsum dolor sit amet,be consetetur sadipscing elitr, sed diam nonumy eirmod tem"
+    - title : "Quantum Physics"
+      image : "images/material/material-4.png"
+      content : "\"Quantum mechanics makes absolutely no sense.\" — Roger Penrose"
 
 ########################### Advantage #########################
 advantage:
   enable : true
   title : "Advantages Of Using <br> Our Product"
-  subtitle : "Lorem ipsum dolor sit amet, da decal consetetur<br> sadipscing elitr, sed diam nonumya eirmod"
-  image : "images/advantage.png"
+  subtitle : "While typical pharmaceuticals come with risky side effects and black box warnings, placebo
+    variants of those same drugs come without any of that baggage and a million imaginary benefits to boot!"
   advantageList:
     # advantage list loop
-    - listItem : "Extremely lightweight"
-    - listItem : "Excellent breathability"
-    - listItem : "Can increase Cell activation"
-    - listItem : "Glowing Skin In 7 Days"
-    - listItem : "Increasing Glow Of Face"
-    - listItem : "More Beautiful Face Skin"
-
+    - listItem : "Extremely cheap"
+    - listItem : "Excellent safety profile"
+    - listItem : "Small chance of positive benefits"
+    - listItem : "Potential random effects"
+    - listItem : "Endless use cases"
+    - listItem : "Doesn't enrich big pharma"
+  image : "images/advantage.png"
 
 ######################## Promo Video ##########################
 video:
   enable : true
   title : "How To Use This Product?"
-  content : "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et
-          dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et."
+  content : "It's a free country, so nobody can tell you how to use our products. If anyone tries to tell you what to do,
+        you should exercise your 2nd Amendment rights. However, there is only one right way to use a suppository. 
+        We'll tell you what that is in this video."
   videoThumb : "images/video-thumb.jpg"
   videoURL : "https://www.youtube.com/embed/YEYheg3AEWY?si=dLbfDcIJ5miYC93P"
 
